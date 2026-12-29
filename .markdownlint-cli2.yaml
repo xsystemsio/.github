@@ -1,0 +1,16 @@
+config:
+  default: true
+  MD013: false # line length — prose is one line per paragraph, soft-wrapped
+  MD024: { siblings_only: true } # repeated headings under different parents
+  MD025: { front_matter_title: "" } # a YAML title: key is metadata, not the H1
+  # GitHub removes CSS from a README, so the banner in profile/README.md is an
+  # image inside an HTML heading, with a light and a dark file through <picture>.
+  MD033: { allowed_elements: [br, h1, a, picture, source, img] }
+  MD046: { style: fenced }
+  MD048: { style: backtick }
+  MD004: { style: dash }
+  MD049: { style: underscore }
+  MD050: { style: asterisk }
+ignores:
+  - node_modules/**
+  - dist/**
